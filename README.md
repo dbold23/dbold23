@@ -87,7 +87,7 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 </tr>
 </table>
 
-## Spin it in 3D
+## 3D models
 
 <p align="center"><img src="assets/motion/easter-barrel-roll.gif" width="320" alt="My white shark model doing barrel rolls while weeeeeee types itself out" title="weeeeeee"></p>
 
@@ -101,7 +101,7 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 
 <p align="center"><a href="assets/sevengill-handling-dummy.stl"><img src="assets/tiles/sevengill-dummy.svg" alt="Life-size 2 m sevengill handling dummy, rotatable" title="Holds very still for tagging practice" width="60%"></a><br><sub>Life-size 2 m sevengill handling dummy; prints in 10 segments</sub></p>
 
-<sub>Click one to open it in GitHub's 3D viewer: drag to orbit, scroll to zoom. Hover for a word from the models.</sub>
+<sub>Click any model to open it in GitHub's 3D viewer, where you can drag to rotate it and scroll to zoom. Hover for a word from the models.</sub>
 
 ## Where I work
 
