@@ -118,7 +118,7 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 <br>
 <img src="assets/flow-pose3d.svg" width="100%" alt="Detect, segment, fit, measure, ledger">
 
-250 individual sharks fitted. Girth still reads 7 to 12% wide on a model of known shape, and body proportions do not yet repeat well enough between clips to compare sharks. Re-ID works on the trailing edge of the dorsal fin. <a href="https://github.com/dbold23/shark-pose-3d-skeleton">Code skeleton.</a>
+250 individual sharks fitted. Girth in real units is not reliable enough to quote, and body proportions do not yet repeat well enough between clips to compare sharks. <a href="https://github.com/dbold23/shark-pose-3d-skeleton">Code skeleton.</a>
 </details>
 
 <details>
