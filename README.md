@@ -90,17 +90,16 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 
 ## 3D models
 
-<p align="center"><img src="assets/motion/easter-barrel-roll.gif" width="320" alt="My white shark model doing barrel rolls while weeeeeee types itself out" title="weeeeeee"></p>
-
 <table>
 <tr>
-<td width="33%"><a href="assets/white-shark.stl"><img src="assets/spin-white-shark.svg" alt="White shark 3D model, rotating" title="weeeeeee" width="100%"></a></td>
-<td width="33%"><a href="assets/leopard-shark.stl"><img src="assets/spin-leopard-shark.svg" alt="Leopard shark 3D model, rotating" title="The leopard shark would like to get off now" width="100%"></a></td>
-<td width="33%"><a href="assets/relay-station-revg.stl"><img src="assets/tiles/relay-tripod.svg" alt="RELAY Rev G field station CAD, rotatable" title="Not a shark. Spins anyway." width="100%"></a></td>
+<td width="50%"><a href="assets/relay-station-revg.stl"><img src="assets/tiles/relay-tripod.svg" alt="RELAY Rev G field station CAD, rotatable" title="Not a shark. Spins anyway." width="100%"></a></td>
+<td width="50%"><a href="assets/sevengill-handling-dummy.stl"><img src="assets/tiles/sevengill-dummy.svg" alt="Life-size 2 m sevengill handling dummy, rotatable" title="Holds very still for tagging practice" width="100%"></a></td>
+</tr>
+<tr>
+<td align="center"><sub>RELAY field station, CAD</sub></td>
+<td align="center"><sub>Life-size 2 m sevengill handling dummy; prints in 10 segments</sub></td>
 </tr>
 </table>
-
-<p align="center"><a href="assets/sevengill-handling-dummy.stl"><img src="assets/tiles/sevengill-dummy.svg" alt="Life-size 2 m sevengill handling dummy, rotatable" title="Holds very still for tagging practice" width="60%"></a><br><sub>Life-size 2 m sevengill handling dummy; prints in 10 segments</sub></p>
 
 <sub>Click any model to open it in GitHub's 3D viewer, where you can drag to rotate it and scroll to zoom. Hover for a word from the models.</sub>
 
@@ -173,9 +172,5 @@ Sparse points, dense cloud, mesh, textured model: one cave, stage by stage. Evid
   <img alt="AWS" src="https://img.shields.io/badge/AWS%20EC2-0b1f33?style=flat-square&logo=amazonwebservices&logoColor=2bb3a9">
 </p>
 
-<details>
-<summary><sub>psst...</sub></summary>
-<p align="center"><img src="assets/motion/easter-leopard-spin.gif" width="220" alt="My leopard shark model, seen from above, chasing its tail" title="Almost got it"><br><sub>The leopard shark, still chasing its tail.</sub></p>
-</details>
-
+<p align="center"><sub>Banner: white shark from the DigitalLife3D Model 92A scan (CC BY-NC 4.0).</sub></p>
 <p align="center"><sub>No sharks were harmed in the making of this README. Several were spun quite a lot.</sub></p>
