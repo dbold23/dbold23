@@ -142,17 +142,16 @@ def flow(slug, title, steps, note, accent=TEAL):
 
 def relay_chart():
     """Weakest tag each detector path first validates, synthetic AWGN bench.
-    Source: Relay-Cellular docs/RANGE_BUDGET.md, testing/bench_range.py, 2026-09-09.
+    Source: Relay-Cellular docs/RANGE_BUDGET.md, testing/bench_range.py: 50% points over ten seeds, 2026-12-13.
     Lower (more negative) is better, so bars grow to the left from +12 dB.
     """
     rows = [
         ("Welch survey (old)", 9, "+9 dB"),
         ("STFT survey", -9, "-9 dB"),
-        ("Matched filter", -15, "-15 dB"),
-        ("MF + fold, 91 s", -18, "-18 dB"),
-        ("MF + fold, 141 s", -21, "-21 dB"),
+        ("Matched filter", -12, "-12 dB"),
+        ("Filter + fold, 91 s", -18, "-18 dB"),
     ]
-    W, H = 880, 300
+    W, H = 880, 262
     x0, x1 = 220, 820          # x0 = -24 dB, x1 = +12 dB
     def px(db):
         return x0 + (db + 24) / 36 * (x1 - x0)
@@ -169,10 +168,10 @@ def relay_chart():
         out.append(f'<text x="{x0 - 14}" y="{y + 17}" text-anchor="end" font-family="{FONT}" font-size="13" fill="{FOAM}">{escape(label)}</text>')
         out.append(f'<rect x="{left:.1f}" y="{y}" width="{base - left:.1f}" height="24" rx="4" fill="{col}" fill-opacity="{.55 if i == 0 else .85}"/>')
         out.append(f'<text x="{left - 8:.1f}" y="{y + 17}" text-anchor="end" font-family="{FONT}" font-size="12.5" font-weight="600" fill="{FOAM}">{txt}</text>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Weakest in-channel SNR at which each RelayStation detector path first validates a tag, synthetic noise bench: Welch +9 dB, STFT -9 dB, matched filter -15 dB, matched filter with fold -18 dB at 91 s and -21 dB at 141 s.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Weakest in-channel SNR at which each RelayStation detector path first validates a tag, synthetic noise bench: Welch +9 dB, STFT -9 dB, matched filter -12 dB, matched filter with fold -18 dB at 91 s.">
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="{NAVY}" stroke="{TEAL_DIM}" stroke-opacity=".6"/>
 <text x="24" y="36" font-family="{FONT}" font-size="17" font-weight="700" fill="{FOAM}">Weakest tag each detector finds (in-channel SNR, dB)</text>
-<text x="24" y="56" font-family="{FONT}" font-size="12" fill="{MIST}">Longer bar = hears a fainter tag. Bench on synthetic noise, 2026-09-09; the outdoor range walk is not yet redone.</text>
+<text x="24" y="56" font-family="{FONT}" font-size="12" fill="{MIST}">Longer bar = hears a fainter tag. Simulated noise, ten runs per point, December 2026.</text>
 {"".join(out)}
 </svg>'''
     (OUT / "relay-sensitivity.svg").write_text(svg)
@@ -203,12 +202,12 @@ if __name__ == "__main__":
           ("Verify", ["judge, don't draw", "faster and steadier"])],
          "Built and wired end to end; the first verification round is what turns the loop.", accent=AMBER)
     flow("pose3d", "shark-pose-3d, per-individual fit",
-         [("Detect", ["16 keypoints", "YOLOv8-pose"]),
+         [("Detect", ["16 keypoints", "ViTPose"]),
           ("Segment", ["SAM2 silhouette", "per frame"]),
           ("Fit", ["SharkSMPL over a", "window of frames"]),
           ("Measure", ["girth field, station", "chords, proportions"]),
           ("Ledger", ["per-individual record", "with refusals"])],
-         "Length proportions are quotable; absolute girth waits on an external calibration (drone stations).")
+         "Aim: a yearly check-up that finds what changed in one known shark between visits.")
     relay_chart()
     print("wrote", sorted(p.name for p in OUT.iterdir()))
 

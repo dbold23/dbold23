@@ -11,12 +11,12 @@
 </p>
 
 <p align="center"><b>I build the tools that measure wild animals we can rarely touch.</b><br>
-<sub>CSU Monterey Bay marine science, 2026 · MBARI FathomNet intern · AAUS scientific diver</sub></p>
+<sub>B.S. Marine Science, CSU Monterey Bay, 2026 · MBARI intern, summer 2026 · AAUS scientific diver</sub></p>
 
 <p align="center"><img src="assets/mbari-presenting.jpg" width="100%" alt="Dan Sambold presenting his summer internship work from the podium at MBARI, with the FathomNet database on screen"><br>
 <sub><b>Presenting my summer internship work at MBARI</b>, with the FathomNet database on screen.</sub></p>
 
-<img src="assets/tiles/field-strip.svg" alt="In the water, with a tag and antenna, a RelayStation at sunset, presenting shark research" width="100%">
+<img src="assets/tiles/field-strip.svg" alt="In the water, with a tag and antenna, a radio tag held over a marsh at sunset, presenting shark research" width="100%">
 
 ## Let's work together
 
@@ -24,9 +24,9 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 
 | Project | What needs work |
 |---|---|
-| [shark-pose-3d](https://github.com/dbold23/shark-pose-3d-skeleton#collaborate) | Absolute girth calibration (drone or phantom); more views of the same animal |
+| [shark-pose-3d](https://github.com/dbold23/shark-pose-3d-skeleton#collaborate) | Sharks filmed and measured by hand; repeat visits to the same animal |
 | [Shark Scar Annotator](https://github.com/dbold23/shark-scar-annotator-skeleton#collaborate) | Inter-rater evidence on real scars; expert answer keys; other scar archives |
-| [RelayStation](https://github.com/dbold23/relaystation-skeleton#collaborate) | The outdoor range walk; noise captures from new sites; field partners with VHF tags |
+| [RelayStation](https://github.com/dbold23/relaystation-skeleton#collaborate) | Outdoor range walks; noise captures from new sites; field partners with VHF tags |
 | [anchor](https://github.com/dbold23/anchor-track-skeleton#collaborate) | Ground-truth tracks from paired tags and drones; speed calibration per species |
 | [TerraMesh](https://github.com/dbold23/terramesh-skeleton#collaborate) | Field accuracy tests; on-device testing; intertidal and cave survey partners |
 
@@ -63,19 +63,20 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 
 ## In motion
 
-<p align="center"><img src="assets/motion/pose3d-skeleton-overlay.gif" width="100%" alt="shark-pose-3d: detected keypoints, fitted skeleton and mesh riding a swimming white shark, with the heatmaps and the mesh in camera space"></p>
+<p align="center"><img src="assets/motion/vitpose-keypoints.webp" width="100%" alt="Body landmarks tracked on a white shark swimming past the camera"></p>
+<p align="center"><sub>Body landmarks found automatically on a white shark. On a locked test of 23 sharks, 92.5% of points land within a tenth of the shark's box (PCK@0.1).</sub></p>
 
-<p align="center"><img src="assets/motion/pose3d-fit-process.gif" width="100%" alt="The fit on one shark, stage by stage: video window, keypoints, silhouette, SharkSMPL fit and girth field"></p>
-<p align="center"><sub>One shark, start to finish: video window, keypoints, silhouette, 3D fit, girth field</sub></p>
+<p align="center"><img src="assets/motion/scar-school.webp" width="100%" alt="A 3D white shark with drawn examples of scar types, moving from one to the next"></p>
+<p align="center"><sub>The page that teaches students to tell 11 scar types apart. Scars are drawn. Types: <a href="https://doi.org/10.3389/fmars.2025.1520348">Anderson et al. 2025</a>. Shark: DigitalLife3D, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</sub></p>
 
 <table>
 <tr>
-<td width="50%"><img src="assets/motion/pose3d-fit-optimisation.gif" width="100%" alt="The 3D fit converging step by step, with loss curves"></td>
-<td width="50%"><img src="assets/motion/pose3d-multiwindow-fusion.gif" width="100%" alt="Four video windows fused into one shape record"></td>
+<td width="50%"><img src="assets/motion/relay-node-exploded.gif" width="100%" alt="The compact solar radio node coming apart into labelled parts"></td>
+<td width="50%"><img src="assets/motion/puptag2.gif" width="100%" alt="PUPTAG 2 on a TI-84 Plus CE calculator: a tagged leopard shark, then a field trip to Elkhorn Slough"></td>
 </tr>
 <tr>
-<td align="center"><sub>The optimiser converging, step by step</sub></td>
-<td align="center"><sub>Four video windows fused into one shape</sub></td>
+<td align="center"><sub>The next RelayStation: a compact solar node (CAD, not built yet)</sub></td>
+<td align="center"><sub>PUPTAG: raise and tag a leopard shark on a graphing calculator</sub></td>
 </tr>
 <tr>
 <td><img src="assets/motion/terramesh-abalone-cave.gif" width="100%" alt="TerraMesh: an abalone cave scanned with an iPhone and rebuilt in 3D"></td>
@@ -117,11 +118,11 @@ I'm looking for collaborators, field partners and labs with data. Each project l
 <br>
 <img src="assets/flow-pose3d.svg" width="100%" alt="Detect, segment, fit, measure, ledger">
 
-250 individuals fitted. Length proportions are quotable; absolute girth reads 7 to 12 % wide on a known-truth control and waits on an external calibration. Re-ID works on the trailing edge of the dorsal fin. <a href="https://github.com/dbold23/shark-pose-3d-skeleton">Code skeleton.</a>
+250 individual sharks fitted. Girth still reads 7 to 12% wide on a model of known shape, and body proportions do not yet repeat well enough between clips to compare sharks. Re-ID works on the trailing edge of the dorsal fin. <a href="https://github.com/dbold23/shark-pose-3d-skeleton">Code skeleton.</a>
 </details>
 
 <details>
-<summary><b>Shark Scar Annotator</b> · multi-rater labels on 20 years of footage</summary>
+<summary><b>Shark Scar Annotator</b> · multi-rater labels on footage from 2012 to 2025</summary>
 <br>
 <img src="assets/flow-annotator.svg" width="100%" alt="Label, track, consensus, retrain, verify">
 
@@ -134,7 +135,7 @@ Live for the lab at <a href="https://annotate.shark-id.org">annotate.shark-id.or
 <img src="assets/flow-relay.svg" width="100%" alt="Detection chain">
 <img src="assets/relay-sensitivity.svg" width="100%" alt="Detector sensitivity, synthetic bench">
 
-About 30 dB fainter than the old detector, on a synthetic-noise bench; the outdoor range walk is next. <a href="https://dbold23.github.io/demos/relaystation/">Try the dashboard demo</a> or read the <a href="https://github.com/dbold23/relaystation-skeleton">code skeleton</a>.
+In simulated noise it hears tags 27 dB fainter than the first detector. <a href="https://dbold23.github.io/demos/relaystation/">Try the dashboard demo</a> or read the <a href="https://github.com/dbold23/relaystation-skeleton">code skeleton</a>.
 </details>
 
 <details>
